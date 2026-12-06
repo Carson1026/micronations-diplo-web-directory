@@ -1,6 +1,6 @@
 Constituent countries
-- [[Kingdom of Northwood-Oregon]]
-- [[Grand Kingdom of Humberlea]]
+- [[Northwood-Oregon]]
+- [[Humberlea]]
 
 Dependencies
 - [[Kingdom of Atiera]]

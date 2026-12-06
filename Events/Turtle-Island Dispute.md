@@ -1,14 +1,14 @@
 Participants:
-* [[Empire of Meritia]]
+* [[Meritia]]
 * [[Kingdom of Fontasia]]
 * [[Kingdom of Scynja]]
 * [[Roscami Federation]]
-* [[Crowned Republic of Tyrillym]]
-* [[Kingdom of Skahynistan and Sumtonia]]
-* [[Kingdom of Northwood-Oregon]]
-* [[Free Socialist State of Paloma]]
-* [[Republic of Sawdustistan]]
+* [[Tyrillym]]
+* [[Skahynistan and Sumtonia]]
+* [[Northwood-Oregon]]
+* [[Paloma]]
+* [[Sawdustistan]]
 * [[Republic of Slavtria]]
-* [[Kingdom of Cristoria]]
+* [[Cristoria]]
 # References
 * [Turtle Island dispute - MicroWiki](https://micronations.wiki/wiki/Turtle_Island_dispute)

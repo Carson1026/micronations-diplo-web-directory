@@ -6,8 +6,8 @@ tags:
 Part of the [[Berard-Malloy Convention on Territorial Disputes]].
 
 Permanent members:
-* [[Kingdom of Northwood-Oregon]]
-* [[Empire of Aenopia]]
+* [[Northwood-Oregon]]
+* [[Aenopia]]
 
 Rotating members:
 * 

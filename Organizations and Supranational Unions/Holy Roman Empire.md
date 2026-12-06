@@ -4,18 +4,18 @@ tags:
   - incomplete
 ---
 Members:
-*  [[Kingdom of Wyvern]]
- * [[Commonwealth of Havnesgade-Amager]]
- * [[Confederation of Emmanuelian States]]
+*  [[Wyvern]]
+ * [[Havnesgade-Amager]]
+ * [[Emmanuelian States]]
  * [[Free City of Cleveland]]
  * [[Kingdom of Gradonia]]
  * [[Plushunia]]
- * [[Imperial Federation of Zenrax]]
+ * [[Zenrax]]
  * [[Phoklandian Free State]]
- * [[Principality of Cedarnia]]
- * [[Grand Duchy of Parthia]]
+ * [[Cedarnia]]
+ * [[Parthia]]
  * [[Iceni Social Imperium|State of Iceni]]
- * [[Maritime Republic of The Damariscotta]]
+ * [[The Damariscotta]]
 
 Former members:
 * [[Kingdom of Natal]]

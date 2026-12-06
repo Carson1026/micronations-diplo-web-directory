@@ -1,6 +1,6 @@
 Signatories:
-* [[Kingdom of Northwood-Oregon]]
-* [[Empire of Meritia]]
+* [[Northwood-Oregon]]
+* [[Meritia]]
 
 Part of:
 * [[Turtle-Island Dispute]]

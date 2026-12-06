@@ -1,0 +1,62 @@
+---
+tags:
+  - conventions
+  - incomplete
+---
+Signatories:
+* [[Arstotzkan Union]]
+* [[Curnon]]
+* [[Arbores]]
+* [[Mandriva]]
+* [[Mabruenia]]
+* [[Nicaea]]
+* [[Hokoria]]
+* [[Society Islands]]
+* [[Bushistan]]
+* [[Turisa]]
+* [[Emuþia]]
+* [[Misberia]]
+* [[Checkland]]
+* [[DRotUCE]]
+* [[Takaya]]
+* [[Concordia]]
+* [[Pearson Republic]]
+* [[Novafides]]
+* [[Yotamistan]]
+* [[Pineastone]]
+* [[Erland]]
+* [[Vassland]]
+* [[Eichenland]]
+* [[United Kingdom of States]]
+* [[Ischyrós]]
+* [[Siconia]]
+* [[Ruteschia]]
+* [[Tarsovia]]
+* [[Arkzelia]]
+* [[Rudharta]]
+* [[Stret Merdhin]]
+* [[Trevethan]]
+* [[Corsa]]
+* [[Sisterhood of Sovereigns]]
+* [[Monolocale]]
+* [[Nightjar]]
+* [[Savaia]]
+* [[Novo-Erecteutolectrocia]]
+* [[Synapse Commonwealth]]
+* [[Serenia]]
+* [[Rosania]]
+* [[Pluvia]]
+* [[Faessia]]
+* [[New Ridge]]
+* [[Joshua Tree]]
+* [[Monetlunian Empire]]
+* [[New Königsberg]]
+* [[Nova Nolaki]]
+* [[Pacfic Commonwealth]]
+* [[Bradwell]]
+* [[Suthridge]]
+
+Former signatories:
+* 
+# References
+* [Joan Convention - MicroWiki](https://micronations.wiki/wiki/Joan_Convention)

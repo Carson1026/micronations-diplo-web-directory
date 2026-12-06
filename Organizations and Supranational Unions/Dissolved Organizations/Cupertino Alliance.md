@@ -4,22 +4,22 @@ tags:
   - incomplete
 ---
 Members (at dissolution):
-* [[Kingdom of Pinelandia]]
+* [[Pinelandia]]
 * [[High Kingdom of Mediolaurentia]]
 * [[Saspearian]]
-* [[Free Nation of New Athens]]
+* [[New Athens]]
 * [[Desert District]]
-* [[Kingdom of West Sayville]]
-* [[Empire of Lurdentania]]
+* [[West Sayville]]
+* [[Lurdentania]]
 * [[Elmwycke]]
-* [[Kingdom of Novus Hierosolymis]]
-* [[Soyuzist Republic of Azameen]]
-* [[Kingdom of Pibocip]]
+* [[Novus Hierosolymis]]
+* [[Azameen]]
+* [[Pibocip]]
 * [[Berry Empire]]
-* [[Exarchate of Ovrestlia]]
-* [[Republic of Avalonia]]
+* [[Ovrestlia]]
+* [[Avalonia]]
 * [[United Sea Bass Islands]]
-* [[Federal Republic of Aarland]]
+* [[Aarland]]
 * [[United Sea Bass Islands]]
 
 Former members:

@@ -5,7 +5,7 @@ tags:
   - incomplete
 ---
 State of the [[Ashukov Federation]].
-Former constituent nation of the [[Commonwealth of Havnesgade-Amager]].
+Former constituent nation of the [[Havnesgade-Amager]].
 
 Diplomatic Relations:
 * 

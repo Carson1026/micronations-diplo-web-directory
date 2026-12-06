@@ -3,8 +3,8 @@ tags:
   - incomplete
 ---
 Signatories:
-* [[Kingdom of Northwood-Oregon]]
-* [[Empire of Sayville]]
+* [[Northwood-Oregon]]
+* [[Sayville, Empire of]]
 
 Former signatories:
 * 

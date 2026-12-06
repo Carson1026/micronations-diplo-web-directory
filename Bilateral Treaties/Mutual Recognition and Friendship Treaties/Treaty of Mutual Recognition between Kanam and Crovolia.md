@@ -1,0 +1,12 @@
+---
+aliases:
+  - A TREATY BETWEEN THE GOVERNMENT OF THE KINGDOM OF KANAM AND THE GOVERNMENT OF THE REPUBLIC OF CROVOLIA ON MUTUAL RECOGNITION, DIPLOMATIC RELATIONS & COOPERATION
+tags:
+  - MRTS
+  - incomplete
+---
+Signatories:
+* [[Kanam]]
+* [[Crovolia]]
+# References
+* User submitted

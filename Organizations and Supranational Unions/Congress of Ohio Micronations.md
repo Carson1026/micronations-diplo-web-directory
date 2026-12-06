@@ -1,8 +1,8 @@
 Members:
-* [[Kingdom of Northwood-Oregon]]
-* [[Kingdom of Pibocip]]
-* [[Republic of Sawdustistan]]
+* [[Northwood-Oregon]]
+* [[Pibocip]]
+* [[Sawdustistan]]
 
 Former Members:
-* [[Kingdom of Cristoria]]
+* [[Cristoria]]
 * [[Republic of Slavtria]]
