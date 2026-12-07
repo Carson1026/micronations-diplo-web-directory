@@ -1,3 +1,8 @@
+---
+tags:
+  - conventions
+  - incomplete
+---
 Signatories:
 * [[Aethodia]]
 * [[New Athens]]
