@@ -9,7 +9,7 @@ Diplomatic Relations:
 * 
 
 Member of:
-* 
+* [[Organization of Islamic Micronations]]
 
 Conventions ratified:
 * 

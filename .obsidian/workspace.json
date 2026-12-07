@@ -42,6 +42,30 @@
             }
           },
           {
+            "id": "aecb9b4dc1c0f382",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Micronations/Rovia.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "Rovia"
+            }
+          },
+          {
             "id": "90b36667ac80e96b",
             "type": "leaf",
             "state": {
@@ -66,7 +90,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -229,34 +253,34 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "0ddbb57a08e06b31",
+  "active": "94cb3158d7dcddcc",
   "lastOpenFiles": [
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Friendship and Cooperation Between the Angle-Saxish Kingdom the Commonwealth of Austenasia.md",
-    "Micronations/Commonwealth of Austenasia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition Mahuset and Commonwealth of Austenasia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Two Nations.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty Of Recognition Mutually Between The United Sea Bass Islands And The Kingdom Of Northwood-Oregon.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition Between the Kingdom of Northwood-Oregon and the State of Vishwamitra.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition Between the Kingdom of Northwood-Oregon and The Kingdom of Pibocip.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition Between the Kingdom of Northwood-Oregon and the Empire of Aenopia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition Between the Kingdom of Northwood-Oregon and the Dominion of Minoir Minor.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition between the Karno-Ruthenian Empire and the Kingdom of Northwood-Oregon.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition between Murray River and Phalacia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition between Levinia and Phalacia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Mutual Recognition between Kanam and Raetanland.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Treaty of Friendship between the Holy Theodorican Reich and Phalacia.md",
-    "Bilateral Treaties/Mutual Recognition and Friendship Treaties/Auckland Accords.md",
-    "Micronations/Voldenstien.md",
-    "Micronations/Walthari.md",
-    "Micronations/Jomblonisme.md",
-    "Organizations and Supranational Unions/Intermicronational Telecommunication Union.md",
-    "Organizations and Supranational Unions/Holy Roman Empire.md",
-    "Organizations and Supranational Unions/High Kingdom of Mediolaurentia.md",
-    "Micronations/Hausgurd.md",
-    "Micronations/Dane Republic.md",
-    "Micronations/Corea.md",
-    "Micronations/Concordia, Republic of.md",
-    "Micronations/Cambria.md",
+    "Micronations/Quetta.md",
+    "Organizations and Supranational Unions/Organization of Islamic Micronations.md",
+    "Micronations/Al Maqas.md",
+    "Micronations/Moeezland.md",
+    "Micronations/Vishwamitra.md",
+    "Micronations/Ugori.md",
+    "Micronations/Kartal.md",
+    "Micronations/Sovaĝujo.md",
+    "Micronations/Hasanistan.md",
+    "Micronations/Marabistan.md",
+    "Micronations/Umaristan.md",
+    "Micronations/Al-Shat.md",
+    "Micronations/Dunjakistan.md",
+    "Micronations/Huguma.md",
+    "Micronations/Islambol.md",
+    "Micronations/Tamimnagar.md",
+    "Micronations/Arsalania.md",
+    "Micronations/Zarocoria.md",
+    "Micronations/Rovia.md",
+    "Micronations/Azameen.md",
+    "Micronations/Imruland.md",
+    "Micronations/Khilafat e Isakhelistan.md",
+    "Micronations/Kasimids.md",
+    "Micronations/Northwood-Oregon.md",
+    "Bilateral Treaties/Avalonian-Northwood-Oregonian Co-Op.md",
+    "Conventions/Wrythe Convention.md",
     "quartz/public/static/giscus/light.css",
     "quartz/public/static/giscus/dark.css",
     "quartz/public/static/og-image.png",

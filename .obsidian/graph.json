@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "-path:\"Bilateral Treaties/Mutual Recognition and Friendship Treaties\" -path:Meta -path:Templates  ",
   "showTags": false,
   "showAttachments": false,
@@ -43,7 +43,7 @@
       }
     }
   ],
-  "collapse-display": true,
+  "collapse-display": false,
   "showArrow": false,
   "textFadeMultiplier": 0,
   "nodeSizeMultiplier": 1.01875,
@@ -53,6 +53,6 @@
   "repelStrength": 12.7083333333333,
   "linkStrength": 1,
   "linkDistance": 250,
-  "scale": 0.19450022690615854,
+  "scale": 0.050344177366517875,
   "close": true
 }
