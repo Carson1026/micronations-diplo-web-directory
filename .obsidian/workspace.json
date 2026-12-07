@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Micronations/Rovia.md",
+                "file": "Conventions/Convention Against Extra-Micronational Coercion in Micronationalism.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -62,7 +62,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Rovia"
+              "title": "Convention Against Extra-Micronational Coercion in Micronationalism"
             }
           },
           {
@@ -253,8 +253,9 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "94cb3158d7dcddcc",
+  "active": "aecb9b4dc1c0f382",
   "lastOpenFiles": [
+    "Micronations/Rovia.md",
     "Micronations/Quetta.md",
     "Organizations and Supranational Unions/Organization of Islamic Micronations.md",
     "Micronations/Al Maqas.md",
@@ -273,7 +274,6 @@
     "Micronations/Tamimnagar.md",
     "Micronations/Arsalania.md",
     "Micronations/Zarocoria.md",
-    "Micronations/Rovia.md",
     "Micronations/Azameen.md",
     "Micronations/Imruland.md",
     "Micronations/Khilafat e Isakhelistan.md",
