@@ -47,7 +47,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Conventions/Convention Against Extra-Micronational Coercion in Micronationalism.md",
+                "file": "index.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -62,31 +62,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Convention Against Extra-Micronational Coercion in Micronationalism"
-            }
-          },
-          {
-            "id": "90b36667ac80e96b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Micronations/Dissolved Micronations/Antonia.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": true,
-                "backlinkOpts": {
-                  "collapseAll": false,
-                  "extraContext": false,
-                  "sortOrder": "alphabetical",
-                  "showSearch": false,
-                  "searchQuery": "",
-                  "backlinkCollapsed": false,
-                  "unlinkedCollapsed": true
-                }
-              },
-              "icon": "lucide-file",
-              "title": "Antonia"
+              "title": "index"
             }
           }
         ],
@@ -255,6 +231,10 @@
   },
   "active": "aecb9b4dc1c0f382",
   "lastOpenFiles": [
+    "Micronations/Dissolved Micronations/Antonia.md",
+    "index.md",
+    "README.md",
+    "Conventions/Convention Against Extra-Micronational Coercion in Micronationalism.md",
     "Micronations/Rovia.md",
     "Micronations/Quetta.md",
     "Organizations and Supranational Unions/Organization of Islamic Micronations.md",
@@ -277,10 +257,6 @@
     "Micronations/Azameen.md",
     "Micronations/Imruland.md",
     "Micronations/Khilafat e Isakhelistan.md",
-    "Micronations/Kasimids.md",
-    "Micronations/Northwood-Oregon.md",
-    "Bilateral Treaties/Avalonian-Northwood-Oregonian Co-Op.md",
-    "Conventions/Wrythe Convention.md",
     "quartz/public/static/giscus/light.css",
     "quartz/public/static/giscus/dark.css",
     "quartz/public/static/og-image.png",
